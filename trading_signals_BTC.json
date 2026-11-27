@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-26 14:13 UTC",
+  "timestamp": "2026-11-27 14:12 UTC",
   "base": "BTC-USD",
   "candidate": "XRP-USD",
   "beta": 0.0,
-  "z_current": -0.68,
-  "half_life_days": 77.69,
+  "z_current": -0.6701,
+  "half_life_days": 77.68,
   "direction": "No trade (|z| below entry)",
   "position_candidate": "FLAT",
   "position_base": "FLAT",
