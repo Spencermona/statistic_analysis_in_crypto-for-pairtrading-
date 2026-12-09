@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-08 14:13 UTC",
+  "timestamp": "2026-12-09 14:15 UTC",
   "base": "ETH-USD",
   "candidate": "DOGE-USD",
   "beta": 0.0001,
-  "z_current": -0.3826,
+  "z_current": -0.3699,
   "half_life_days": 50.41,
   "direction": "No trade (|z| below entry)",
   "position_candidate": "FLAT",
